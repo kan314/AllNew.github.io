@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AllNew101</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo/allnew.png" />
+  <!-- Google font for a more official feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo"><a href="#"><img src="logo/allnew.png" alt="Allnew101 logo"></a></div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Achievements</a>
+      <a href="#">Research</a>
+  
+      <div class="dropdown">
+        <button class="dropbtn">Our Robots ▾</button>
+        <div class="dropdown-content">
+          <a href="#">Robot 1</a>
+          <a href="#">Robot 2</a>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <button class="dropbtn">Competition Profile ▾</button>
+        <div class="dropdown-content">
+          <a href="https://ftcscout.org/teams/24070">FTC Scout</a>
+          <a href="https://ftc-events.firstinspires.org/team/24070">FTC Events</a>
+        </div>
+        <a href="#">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <img src="Pictures/team1.jpg" alt="Team Photo" class="hero-img">
+      <h1>AllNew101 #24070</h1>
+      <p>[FTC] FIRST TECH CHALLENGE</p>
+      <a href="#" class="btn">Learn More</a>
+    </div>
+    <div class="slider-arrow left">&#10094;</div>
+    <div class="slider-arrow right">&#10095;</div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="main-grid container">
+
+    <!-- Achievements -->
+    <div class="achievements">
+      <h2>Achievements</h2>
+      <div class="card-row">
+        <div class="card"></div>
+        <div class="card"></div>
+      </div>
+      <button class="btn-outline">View More</button>
+    </div>
+
+    <!-- Research -->
+    <div class="research">
+      <h2>Research</h2>
+      <div class="search-box"></div>
+      <div class="search-box"></div>
+      <div class="search-box"></div>
+    </div>
+
+    <!-- Member -->
+    <div class="member">
+      <h2>Members</h2>
+      <div class="member-carousel">
+        <div class="member-slide" style="display: flex;">
+          <div class="member-card">
+            <img src="Pictures/team1.jpg" alt="Natnitcha A" class="member-image">
+            <div class="member-info">
+              <p class="member-name">Natnitcha A</p>
+            </div>
+          </div>
+        </div>
+        <div class="member-slide" style="display: none;">
+          <div class="member-card">
+            <img src="Pictures/team2.jpg" alt="Thana W" class="member-image">
+            <div class="member-info">
+              <p class="member-name">Thana W</p>
+            </div>
+          </div>
+        </div>
+        <div class="member-slide" style="display: none;">
+          <div class="member-card">
+            <img src="Pictures/team1.jpg" alt="Baramee H" class="member-image">
+            <div class="member-info">
+              <p class="member-name">Baramee H</p>
+            </div>
+          </div>
+        </div>
+        <div class="member-arrow left" onclick="prevMember()">&#10094;</div>
+        <div class="member-arrow right" onclick="nextMember()">&#10095;</div>
+      </div>
+    </div>
+
+    <!-- Picture -->
+    <div class="picture">
+      <h2>Picture</h2>
+    </div>
+
+  </section>
+
+  <!-- Sponsors Section -->
+  <section class="sponsors-section">
+    <div class="container">
+      <h2>Our Sponsors</h2>
+      <div class="sponsors-grid">
+        <div class="sponsor-card">
+          <div class="sponsor-logo">Sponsor 1</div>
+          <p>Company Name</p>
+        </div>
+        <div class="sponsor-card">
+          <div class="sponsor-logo">Sponsor 2</div>
+          <p>Company Name</p>
+        </div>
+        <div class="sponsor-card">
+          <div class="sponsor-logo">Sponsor 3</div>
+          <p>Company Name</p>
+        </div>
+        <div class="sponsor-card">
+          <div class="sponsor-logo">Sponsor 4</div>
+          <p>Company Name</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 AllNew101 Robotics Team</p>
+      <p><a href="#">Privacy Policy</a> | <a href="#">Terms</a> | <a href="#">Contact</a></p>
+      
+      <!-- Social Media Icons -->
+      <div class="social-icons">
+        <a href="https://www.youtube.com/@24070team" target="_blank" class="social-link youtube" title="YouTube"><img src="logo/youtube.png" alt="YouTube"></a>
+        <a href="https://www.facebook.com/profile.php?id=61552007557263" target="_blank" class="social-link facebook" title="Facebook"><img src="logo/facebook.webp" alt="Facebook"></a>
+        <a href="https://instagram.com" target="_blank" class="social-link instagram" title="Instagram"><img src="logo/instagram.png" alt="Instagram"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
