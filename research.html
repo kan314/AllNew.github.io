@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Research - AllNew101</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="logo/allnew.png" />
+  <!-- Google font for a more official feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="research.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Hero Section -->
+  <section class="research-hero">
+    <div>
+      <h1>Research & Innovation</h1>
+      <p>Exploring robotics, engineering, and technology frontiers</p>
+    </div>
+  </section>
+
+  <!-- Main Blog Section -->
+  <div class="blog-container">
+    
+    <!-- Search Bar -->
+    <div class="search-section">
+      <input type="text" id="searchInput" placeholder="Search research articles...">
+      <button onclick="searchPosts()">Search</button>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="research-filter">
+      <button class="filter-btn active" onclick="filterPosts('all')">All</button>
+      <button class="filter-btn" onclick="filterPosts('robotics')">Robotics</button>
+      <button class="filter-btn" onclick="filterPosts('mechanics')">Mechanics</button>
+      <button class="filter-btn" onclick="filterPosts('software')">Software</button>
+      <button class="filter-btn" onclick="filterPosts('ai-ml')">AI & ML</button>
+      <button class="filter-btn" onclick="filterPosts('design')">Design</button>
+    </div>
+
+    <!-- Blog Posts Grid -->
+    <div class="blog-grid" id="blogGrid">
+      
+      <!-- Featured Post -->
+      <article class="blog-post featured-post" data-category="robotics">
+        <div class="blog-image">🤖</div>
+        <div class="blog-content">
+          <span class="blog-category">Robotics</span>
+          <h2>Advanced Motor Control Systems in FTC</h2>
+          <p class="blog-date">February 27, 2026</p>
+          <p class="blog-excerpt">Discover how AllNew101 implements cutting-edge motor control systems for precision movement and efficiency. Learn about PID controllers, motion profiling, and real-time feedback mechanisms that give our robots the competitive edge in FTC challenges.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By Engineering Team</span>
+            <a href="post1.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="blog-post" data-category="software">
+        <div class="blog-image">💻</div>
+        <div class="blog-content">
+          <span class="blog-category">Software</span>
+          <h2>Robot Operating System Integration</h2>
+          <p class="blog-date">February 20, 2026</p>
+          <p class="blog-excerpt">Exploring how we leverage ROS (Robot Operating System) to streamline communication between different robot subsystems. This post covers middleware architecture and inter-process communication strategies.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By Software Division</span>
+            <a href="post2.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="blog-post" data-category="design">
+        <div class="blog-image">🎨</div>
+        <div class="blog-content">
+          <span class="blog-category">Design</span>
+          <h2>CAD and 3D Modeling Best Practices</h2>
+          <p class="blog-date">February 13, 2026</p>
+          <p class="blog-excerpt">A deep dive into our CAD workflow using SolidWorks. Learn about parametric design, design optimization, and collaboration techniques that ensure our robot designs are both functional and manufacturable.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By Design Team</span>
+            <a href="post3.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 4 -->
+      <article class="blog-post" data-category="mechanics">
+        <div class="blog-image">⚙️</div>
+        <div class="blog-content">
+          <span class="blog-category">Mechanics</span>
+          <h2>Drivetrain Optimization Strategies</h2>
+          <p class="blog-date">February 6, 2026</p>
+          <p class="blog-excerpt">Analyzing different drivetrain configurations and their performance characteristics. From mecanum wheels to tank treads, we explore the trade-offs in speed, maneuverability, and power consumption.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By Mechanical Team</span>
+            <a href="post4.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 5 -->
+      <article class="blog-post" data-category="ai-ml">
+        <div class="blog-image">🧠</div>
+        <div class="blog-content">
+          <span class="blog-category">AI & ML</span>
+          <h2>Machine Learning for Vision Systems</h2>
+          <p class="blog-date">January 30, 2026</p>
+          <p class="blog-excerpt">Implementing computer vision and machine learning for object detection and tracking. Discover how AllNew101 trains models to recognize game elements and optimize autonomous strategies.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By AI Research Team</span>
+            <a href="post5.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Post 6 -->
+      <article class="blog-post" data-category="robotics">
+        <div class="blog-image">🔧</div>
+        <div class="blog-content">
+          <span class="blog-category">Robotics</span>
+          <h2>Autonomous Navigation and Path Planning</h2>
+          <p class="blog-date">January 23, 2026</p>
+          <p class="blog-excerpt">Exploring algorithms for autonomous robot navigation including A* pathfinding, sensor fusion, and real-time obstacle avoidance. Learn how our robots independently make decisions in dynamic environments.</p>
+          <div class="blog-footer">
+            <span class="blog-author">By Robotics Team</span>
+            <a href="post6.html" class="read-more">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footer-container"></div>
+
+  <script src="script.js"></script>
+  <script src="research.js"></script>
+
+</body>
+</html>
