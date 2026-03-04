@@ -165,17 +165,37 @@ function showMission() {
 // --- Single-member viewer logic ---
 let viewerIndex = 0;
 
+// Member autoplay
+let memberAutoplayInterval = null;
+
+function startMemberAutoplay() {
+  clearInterval(memberAutoplayInterval);
+  memberAutoplayInterval = setInterval(nextMemberViewer, 3000); // change every 3000ms
+}
+
+function resetMemberAutoplay() {
+  clearInterval(memberAutoplayInterval);
+  startMemberAutoplay();
+}
+
 function renderMemberViewer(index = 0) {
   viewerIndex = (index + memberData.length) % memberData.length;
   const m = memberData[viewerIndex];
+  const container = document.getElementById('memberCardView');
   const img = document.getElementById('viewerImg');
   const nameEl = document.getElementById('viewerName');
   const roleEl = document.getElementById('viewerRole');
-  if (!img || !nameEl || !roleEl) return;
-  img.src = m.img;
-  img.alt = m.name;
-  nameEl.textContent = m.name;
-  roleEl.textContent = m.role;
+  if (!container || !img || !nameEl || !roleEl) return;
+
+  // Smooth fade-out, swap content, then fade-in
+  container.classList.add('fade');
+  setTimeout(() => {
+    img.src = m.img;
+    img.alt = m.name;
+    nameEl.textContent = m.name;
+    roleEl.textContent = m.role;
+    container.classList.remove('fade');
+  }, 320); // matches CSS 300ms transition
 }
 
 function nextMemberViewer() {
@@ -191,8 +211,8 @@ document.addEventListener('DOMContentLoaded', function() {
   const prevBtn = document.getElementById('memberPrev');
   const nextBtn = document.getElementById('memberNext');
   const viewerImg = document.getElementById('viewerImg');
-  if (prevBtn) prevBtn.addEventListener('click', prevMemberViewer);
-  if (nextBtn) nextBtn.addEventListener('click', nextMemberViewer);
+  if (prevBtn) prevBtn.addEventListener('click', function() { prevMemberViewer(); resetMemberAutoplay(); });
+  if (nextBtn) nextBtn.addEventListener('click', function() { nextMemberViewer(); resetMemberAutoplay(); });
   
   // Add hover image swap for viewer
   if (viewerImg) {
@@ -212,4 +232,5 @@ document.addEventListener('DOMContentLoaded', function() {
   
   // initial render
   renderMemberViewer(0);
+  startMemberAutoplay();
 });

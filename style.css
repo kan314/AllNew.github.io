@@ -196,6 +196,13 @@ body {
   color: black;
 }
 
+/* Make the picture panel span three grid columns on wide screens */
+@media (min-width: 1100px) {
+  .main-grid .picture {
+    grid-column: span 3;
+  }
+}
+
 /* Achievement cards */
 .card-row {
   display: flex;
@@ -318,6 +325,16 @@ body {
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
 }
 
+/* Smooth transition for member viewer */
+.member-card-view {
+  transition: opacity 300ms ease, transform 300ms ease;
+  will-change: opacity, transform;
+}
+.member-card-view.fade {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
 .member-card-view .member-image {
   width: 88px;
   height: 88px;
@@ -330,7 +347,7 @@ body {
 .member-card-view .member-image:hover {
   transform: scale(1.1);
   filter: brightness(1.15);
-
+}
 .member-arrow {
   background: transparent;
   border: none;
